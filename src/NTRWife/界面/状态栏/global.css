@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* 配色方案 - 暗夜背德风 */
+  --c-ink: #1a1416; /* 深底：卡片背景 */
+  --c-charcoal: #2a2326; /* 次底：分区背景 */
+  --c-ember: #c9374a; /* 主点缀：堕落值/警示 */
+  --c-blush: #e8b4b8; /* 软点缀：丝袜/情色 */
+  --c-mist: #a89fa3; /* 次要文字 */
+  --c-bone: #f5ecdf; /* 主文字 */
+  --c-gilt: #c9a25a; /* 高亮：标签/分隔 */
+  --c-line: #3a2f33; /* 边框线 */
+
+  --font-mono: 'Courier New', 'Microsoft YaHei', monospace;
+  --font-sans: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}

@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "系统变量": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "当前时间": {
+          "default": "2024/3/10 19:00",
+          "type": "string"
+        },
+        "当前情景": {
+          "default": "江南市/锦绣御园/802室/安碧如与<user>在家/周日晚上",
+          "type": "string"
+        },
+        "时间段": {
+          "default": "夜间",
+          "type": "string",
+          "enum": [
+            "早晨",
+            "上午",
+            "午间",
+            "下午",
+            "黄昏",
+            "夜间",
+            "深夜"
+          ]
+        },
+        "主线最近经历": {
+          "default": "安碧如刚在瑜伽馆连上三节流瑜伽回家洗澡，等老公回来揉腿",
+          "type": "string"
+        }
+      }
+    },
+    "安碧如": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "堕落值": {
+          "default": 0,
+          "type": "number"
+        },
+        "心理状态": {
+          "default": "老公回来了正好让他给我揉腿，茶几新买的丝袜还没试穿",
+          "type": "string"
+        },
+        "丝袜状态": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "款色": {
+              "default": "未穿",
+              "type": "string"
+            },
+            "完整性": {
+              "default": "完好在身",
+              "type": "string"
+            },
+            "穿法或所在": {
+              "default": "茶几上未拆封，两双：黑丝与深灰开裆",
+              "type": "string"
+            }
+          }
+        },
+        "穿着状态": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "发型": {
+              "default": "半干长发散在脸颊与脑后",
+              "type": "string"
+            },
+            "妆容": {
+              "default": "洗完澡素颜",
+              "type": "string"
+            },
+            "上衣": {
+              "default": "<user>的白色宽大旧T恤",
+              "type": "string"
+            },
+            "胸罩": {
+              "default": "未穿/真空",
+              "type": "string"
+            },
+            "下装": {
+              "default": "未穿外裤/两条光腿搭在<user>腿上",
+              "type": "string"
+            },
+            "内裤": {
+              "default": "黑色无痕内裤/从T恤下摆隐约露出一线",
+              "type": "string"
+            },
+            "鞋子": {
+              "default": "未穿/光脚",
+              "type": "string"
+            }
+          }
+        },
+        "当前位置": {
+          "default": "锦绣御园802室客厅地毯",
+          "type": "string"
+        },
+        "当前活动": {
+          "default": "盘腿坐在茶几旁把双腿搭在<user>腿上让他揉腿",
+          "type": "string"
+        }
+      }
+    },
+    "安碧如经历": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "口舌": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "人数": {
+              "default": 0,
+              "type": "number"
+            },
+            "次数": {
+              "default": 0,
+              "type": "number"
+            },
+            "饮精_本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "饮精_累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "描述": {
+              "default": "唇色红/只含过<user>",
+              "type": "string"
+            }
+          }
+        },
+        "胸部": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "人数": {
+              "default": 0,
+              "type": "number"
+            },
+            "次数": {
+              "default": 0,
+              "type": "number"
+            },
+            "射胸_本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "射胸_累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "描述": {
+              "default": "C罩杯圆润/只被<user>碰过",
+              "type": "string"
+            }
+          }
+        },
+        "丝脚": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "人数": {
+              "default": 0,
+              "type": "number"
+            },
+            "次数": {
+              "default": 0,
+              "type": "number"
+            },
+            "射丝脚_本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "射丝脚_累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "描述": {
+              "default": "脚踝细/裸粉色甲油/只配合过<user>",
+              "type": "string"
+            }
+          }
+        },
+        "逼穴": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "人数": {
+              "default": 0,
+              "type": "number"
+            },
+            "次数": {
+              "default": 0,
+              "type": "number"
+            },
+            "内射_本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "内射_累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "描述": {
+              "default": "内壁紧致/只接纳过<user>",
+              "type": "string"
+            }
+          }
+        },
+        "子宫": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "人数": {
+              "default": 0,
+              "type": "number"
+            },
+            "次数": {
+              "default": 0,
+              "type": "number"
+            },
+            "灌精_本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "灌精_累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "描述": {
+              "default": "位置正常/非常敏感",
+              "type": "string"
+            }
+          }
+        },
+        "潮吹次数": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "单次最高": {
+              "default": 0,
+              "type": "number"
+            }
+          }
+        },
+        "高潮次数": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "本次": {
+              "default": 0,
+              "type": "number"
+            },
+            "累计": {
+              "default": 0,
+              "type": "number"
+            },
+            "单次最高": {
+              "default": 0,
+              "type": "number"
+            }
+          }
+        },
+        "全身精液": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "本次被射": {
+              "default": 0,
+              "type": "number"
+            },
+            "历史累计": {
+              "default": 0,
+              "type": "number"
+            }
+          }
+        },
+        "避孕状态": {
+          "default": "常态口服避孕药/有防护",
+          "type": "string"
+        }
+      }
+    }
+  }
+}
