@@ -21,7 +21,7 @@
         <div class="part-body" v-if="part_data(p.key).人数 > 0 || has_cum(p.key)">
           <div class="part-desc">{{ part_data(p.key).描述 }}</div>
           <div class="part-cum" v-if="p.cum_label">
-            {{ p.cum_label }}: 次 {{ part_cum(p.key, p.cum_本次!) }}ml / 累计 {{ part_cum(p.key, p.cum_累计!) }}ml
+            {{ p.cum_label }}: 本次 {{ part_cum(p.key, p.cum_本次) }}ml / 累计 {{ part_cum(p.key, p.cum_累计) }}ml
           </div>
         </div>
         <div class="part-body vacant" v-else>
@@ -33,12 +33,12 @@
     <div class="counter-grid">
       <div class="counter-card">
         <div class="c-title">💦 潮吹次数</div>
-        <div class="c-val">次 {{ squirt.本次 }} / 累计 {{ squirt.累计 }}</div>
+        <div class="c-val">本次 {{ squirt.本次 }} / 累计 {{ squirt.累计 }}</div>
         <div class="c-sub">单次最高: {{ squirt.单次最高 }}</div>
       </div>
       <div class="counter-card">
         <div class="c-title">❤️ 高潮次数</div>
-        <div class="c-val">次 {{ orgasm.本次 }} / 累计 {{ orgasm.累计 }}</div>
+        <div class="c-val">本次 {{ orgasm.本次 }} / 累计 {{ orgasm.累计 }}</div>
         <div class="c-sub">单次最高: {{ orgasm.单次最高 }}</div>
       </div>
       <div class="counter-card full">
